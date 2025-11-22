@@ -1,0 +1,5 @@
+{
+  "name": "Elsayed Farouk (Scientific Researcher)",
+  "description": "An AI-powered scientific research agent that aggregates real-world academic sources via Google Search and synthesizes them into structured review articles.",
+  "requestFramePermissions": []
+}
